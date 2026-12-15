@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#2b2620"/>
+  <rect x="34" y="150" width="72" height="52" rx="10" fill="#96690f"/>
+  <rect x="34" y="142" width="72" height="52" rx="10" fill="#d9a441" stroke="#171310" stroke-width="3"/>
+  <text x="70" y="175" font-family="monospace" font-size="17" font-weight="bold" text-anchor="middle" fill="#2b2620">ctrl</text>
+  <rect x="118" y="150" width="88" height="52" rx="10" fill="#96690f"/>
+  <rect x="118" y="142" width="88" height="52" rx="10" fill="#d9a441" stroke="#171310" stroke-width="3"/>
+  <text x="162" y="175" font-family="monospace" font-size="17" font-weight="bold" text-anchor="middle" fill="#2b2620">shift</text>
+  <rect x="62" y="52" width="116" height="92" rx="14" fill="#a99a78"/>
+  <rect x="62" y="40" width="116" height="92" rx="14" fill="#f3ead8" stroke="#c0392b" stroke-width="6"/>
+  <text x="78" y="64" font-family="monospace" font-size="15" fill="#7a6a4a">k</text>
+  <text x="120" y="112" font-family="monospace" font-size="58" font-weight="bold" text-anchor="middle" fill="#2b2620">K</text>
+</svg>
